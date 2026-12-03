@@ -1,5 +1,7 @@
 # 🧩 ZoneID Unblocker (Windows)
 
+[![ZoneID-Unblocker CI](https://github.com/opours/ZoneID-Unblocker/actions/workflows/ci.yml/badge.svg)](https://github.com/opours/ZoneID-Unblocker/actions/workflows/ci.yml)
+
 ⚠️ **Security Warning**
 
 The removal of the *Zone.Identifier* stream should **only** be performed on files whose origin is **known and trusted**.  
